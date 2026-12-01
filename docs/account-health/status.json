@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "simulation_only": true,
-  "checked_at": "2026-12-01T10:46:05.578355+00:00",
+  "checked_at": "2026-12-01T10:49:13.629024+00:00",
   "calendar_version": "xnys-2024-2027-v1",
   "accounts": [
     {
@@ -9,34 +9,30 @@
       "label": "STOCK",
       "status": "BLOCKED",
       "reason_codes": [
-        "DATA_MISSING_INVALID_OR_STALE",
         "ACCOUNT_INVALID_OR_STALE",
         "HISTORICAL_RECONCILIATION_REQUIRED",
-        "PUBLICATION_UNCONFIRMED",
-        "INGESTION_UNKNOWN_OR_BLOCKED"
+        "PUBLICATION_UNCONFIRMED"
       ],
       "explanations": [
-        "stale, synthetic or mismatched accepted snapshot",
         "duplicate performance sessions; historical reconciliation required",
         "Original timestamped provider responses absent; arithmetic consistency does not authenticate market sessions.",
-        "[Errno 2] No such file or directory: 'monitoring/account_receipts/stock.json'",
-        "latest ingestion status is overdue"
+        "[Errno 2] No such file or directory: 'monitoring/account_receipts/stock.json'"
       ],
       "expected_session": "2026-11-30",
-      "last_verified_data_session": null,
+      "last_verified_data_session": "2026-11-30",
       "last_successful_account_advancement": null,
       "last_recorded_valuation": "2026-11-02",
-      "checked_at": "2026-12-01T10:46:05.578355+00:00",
+      "checked_at": "2026-12-01T10:49:13.629024+00:00",
       "expires_at": "2026-12-01T21:00:00+00:00",
-      "data_fresh": false,
+      "data_fresh": true,
       "workflow": {
         "workflow_id": 335407512,
         "path": ".github/workflows/paper-trading.yml",
         "status": "FAILURE",
-        "run_id": 46104903068,
+        "run_id": 46630217619,
         "run_attempt": 1,
-        "url": "https://github.com/iikaitlynii/trading-bot/actions/runs/46104903068",
-        "updated_at": "2026-11-28T03:52:48Z",
+        "url": "https://github.com/iikaitlynii/trading-bot/actions/runs/46630217619",
+        "updated_at": "2026-12-01T10:48:41Z",
         "last_successful_run_at": "2026-11-04T02:17:28Z",
         "last_successful_run_id": 41759638239
       },
@@ -44,7 +40,41 @@
         "https://github.com/iikaitlynii/trading-bot/blob/main/research/reliability/README.md",
         "https://github.com/iikaitlynii/trading-bot/blob/main/paper/performance.csv",
         "https://github.com/iikaitlynii/trading-bot/blob/main/research/reliability/recovery-v1/README.md"
-      ]
+      ],
+      "symbols": {
+        "AAPL": {
+          "http_status": 200,
+          "raw_path": "research/datasets/ingested/raw/5e8bbd893b0a40a63cdcb43bfbccad626b63db546f42e3782ef83e6e530e4fa8.response",
+          "retrieved_at": "2026-12-01T10:48:32.866279+00:00",
+          "snapshot": "research/datasets/ingested/snapshots/4c6442084dd90a9f985fc93461bfd28998f5b5f26b860df208857aad653f486a.json",
+          "source_session": "2026-11-30",
+          "status": "VALIDATED"
+        },
+        "AMZN": {
+          "http_status": 200,
+          "raw_path": "research/datasets/ingested/raw/3abbcdae2e4dcf8ec37834594c0623993bbcd9bd8437267b53d78f9d370c6469.response",
+          "retrieved_at": "2026-12-01T10:48:33.220904+00:00",
+          "snapshot": "research/datasets/ingested/snapshots/b2479e2ee0702f40a624c112d1baed10074171ebaf0486fb2d366b22a38b2059.json",
+          "source_session": "2026-11-30",
+          "status": "VALIDATED"
+        },
+        "MSFT": {
+          "http_status": 200,
+          "raw_path": "research/datasets/ingested/raw/2d57f8a2201f4a1db1568ce235b98ecaa7fa272f10df37ed5c993a7b777aee94.response",
+          "retrieved_at": "2026-12-01T10:48:32.988548+00:00",
+          "snapshot": "research/datasets/ingested/snapshots/5b62c5ba9ccb3bcdbec61e1cffa131ca4069a3ee2ea253a96588b01ed20e1487.json",
+          "source_session": "2026-11-30",
+          "status": "VALIDATED"
+        },
+        "NVDA": {
+          "http_status": 200,
+          "raw_path": "research/datasets/ingested/raw/20f2dba4c8cfc99fc9774edc3a4070e007db79ec7ce6751bb70f42245baa1d5c.response",
+          "retrieved_at": "2026-12-01T10:48:33.089293+00:00",
+          "snapshot": "research/datasets/ingested/snapshots/044e5a6d5d0ef1147b2c1f6ce21790912c18587ec0d1ba655bb37fb0c3ba7a6b.json",
+          "source_session": "2026-11-30",
+          "status": "VALIDATED"
+        }
+      }
     },
     {
       "id": "crypto",
@@ -66,7 +96,7 @@
       "last_verified_data_session": null,
       "last_successful_account_advancement": null,
       "last_recorded_valuation": "2026-10-24",
-      "checked_at": "2026-12-01T10:46:05.578355+00:00",
+      "checked_at": "2026-12-01T10:49:13.629024+00:00",
       "expires_at": "2026-12-02T00:00:00+00:00",
       "data_fresh": false,
       "workflow": {
@@ -96,7 +126,7 @@
       "explanations": [
         "All four forward accounts use separate downloads without accepted input or publication receipts. Saved valuations remain historical and unverified."
       ],
-      "checked_at": "2026-12-01T10:46:05.578355+00:00",
+      "checked_at": "2026-12-01T10:49:13.629024+00:00",
       "expires_at": "2026-12-01T21:00:00+00:00",
       "expected_session": "2026-11-30",
       "last_verified_data_session": null,
@@ -145,10 +175,10 @@
         "workflow_id": 335407512,
         "path": ".github/workflows/paper-trading.yml",
         "status": "FAILURE",
-        "run_id": 46104903068,
+        "run_id": 46630217619,
         "run_attempt": 1,
-        "url": "https://github.com/iikaitlynii/trading-bot/actions/runs/46104903068",
-        "updated_at": "2026-11-28T03:52:48Z",
+        "url": "https://github.com/iikaitlynii/trading-bot/actions/runs/46630217619",
+        "updated_at": "2026-12-01T10:48:41Z",
         "last_successful_run_at": "2026-11-04T02:17:28Z",
         "last_successful_run_id": 41759638239
       },

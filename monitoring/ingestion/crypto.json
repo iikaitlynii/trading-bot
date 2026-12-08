@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07T04:24:10.240560+00:00",
+  "as_of": "2026-12-08T08:23:53.452051+00:00",
   "expected_symbols": [
     "DOGE-USD",
     "SHIB-USD",
@@ -8,36 +8,39 @@
   ],
   "market": "crypto",
   "publication": "NOT_ATTEMPTED",
-  "reason": "MISSING_SYMBOLS: BONK-USD, DOGE-USD, PEPE-USD, SHIB-USD",
+  "reason": "MISSING_SYMBOLS: PEPE-USD",
   "status": "BLOCKED",
   "symbols": {
     "BONK-USD": {
       "http_status": 200,
-      "raw_path": "research/datasets/ingested/raw/d443f785e50f4e1679f477c02534ec779a0202c5435684ec54d446dce493762f.response",
-      "reason": "INVALID_OHLCV: null or nonfinite value",
-      "retrieved_at": "2026-12-07T04:24:10.590806+00:00",
-      "status": "BLOCKED"
+      "raw_path": "research/datasets/ingested/raw/f830ed9ea795548a15e827fc8127bb9b9be8d08b939eb660a6b14484c76e2b34.response",
+      "retrieved_at": "2026-12-08T08:23:53.829776+00:00",
+      "snapshot": "research/datasets/ingested/snapshots/33ff6c222376400dba52d7179775936c999ac6d3082848a43ce45732b9dc9617.json",
+      "source_session": "2026-12-07",
+      "status": "VALIDATED"
     },
     "DOGE-USD": {
       "http_status": 200,
-      "raw_path": "research/datasets/ingested/raw/5b9041d9d98beff5e433aad27244ff912225a472f26010939d6c43f91084924a.response",
-      "reason": "INVALID_OHLCV: null or nonfinite value",
-      "retrieved_at": "2026-12-07T04:24:10.376483+00:00",
-      "status": "BLOCKED"
+      "raw_path": "research/datasets/ingested/raw/49eff8c47827d8f55f7a4dec19eb4c5e1558d9cc377c46a66831f317a071f878.response",
+      "retrieved_at": "2026-12-08T08:23:53.561227+00:00",
+      "snapshot": "research/datasets/ingested/snapshots/555ba04e87d29ebcb19b57d82cd8cbae77b44a902a33ccc6af20e10cdfaea143.json",
+      "source_session": "2026-12-07",
+      "status": "VALIDATED"
     },
     "PEPE-USD": {
       "http_status": 404,
       "raw_path": "research/datasets/ingested/raw/f0b5f9feeac9f1fc93c31b1edc03fbc1fda4acb3ec5e233ebb39d6f8b66e1769.response",
       "reason": "PROVIDER_HTTP_404: support/history undetermined",
-      "retrieved_at": "2026-12-07T04:24:10.527408+00:00",
+      "retrieved_at": "2026-12-08T08:23:53.743333+00:00",
       "status": "BLOCKED"
     },
     "SHIB-USD": {
       "http_status": 200,
-      "raw_path": "research/datasets/ingested/raw/c62d78e551e1e35e8cbbfc1565547f2ad239957e94493f2c1456b6783b693558.response",
-      "reason": "INVALID_OHLCV: null or nonfinite value",
-      "retrieved_at": "2026-12-07T04:24:10.453694+00:00",
-      "status": "BLOCKED"
+      "raw_path": "research/datasets/ingested/raw/fe171ca68f9e1bd1217ef4f12fc21c035133c01ef090f2b9d2268633af309751.response",
+      "retrieved_at": "2026-12-08T08:23:53.678169+00:00",
+      "snapshot": "research/datasets/ingested/snapshots/0637e9268cf973fd2b2eb9a0df0aa53b15d254c12f9eee84353a885703dcfd8c.json",
+      "source_session": "2026-12-07",
+      "status": "VALIDATED"
     }
   }
 }

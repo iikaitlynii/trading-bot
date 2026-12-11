@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "simulation_only": true,
-  "checked_at": "2026-12-11T12:11:25.671929+00:00",
+  "checked_at": "2026-12-11T14:54:55.142323+00:00",
   "calendar_version": "xnys-2024-2027-v1",
   "accounts": [
     {
@@ -9,22 +9,24 @@
       "label": "STOCK",
       "status": "BLOCKED",
       "reason_codes": [
+        "DATA_MISSING_INVALID_OR_STALE",
         "ACCOUNT_INVALID_OR_STALE",
         "HISTORICAL_RECONCILIATION_REQUIRED",
         "PUBLICATION_UNCONFIRMED"
       ],
       "explanations": [
+        "raw bytes do not reproduce accepted snapshot",
         "duplicate performance sessions; historical reconciliation required",
         "Original timestamped provider responses absent; arithmetic consistency does not authenticate market sessions.",
         "[Errno 2] No such file or directory: 'monitoring/account_receipts/stock.json'"
       ],
       "expected_session": "2026-12-10",
-      "last_verified_data_session": "2026-12-10",
+      "last_verified_data_session": null,
       "last_successful_account_advancement": null,
       "last_recorded_valuation": "2026-11-02",
-      "checked_at": "2026-12-11T12:11:25.671929+00:00",
+      "checked_at": "2026-12-11T14:54:55.142323+00:00",
       "expires_at": "2026-12-11T21:00:00+00:00",
-      "data_fresh": true,
+      "data_fresh": false,
       "workflow": {
         "workflow_id": 335407512,
         "path": ".github/workflows/paper-trading.yml",
@@ -40,41 +42,7 @@
         "https://github.com/iikaitlynii/trading-bot/blob/main/research/reliability/README.md",
         "https://github.com/iikaitlynii/trading-bot/blob/main/paper/performance.csv",
         "https://github.com/iikaitlynii/trading-bot/blob/main/research/reliability/recovery-v1/README.md"
-      ],
-      "symbols": {
-        "AAPL": {
-          "http_status": 200,
-          "raw_path": "research/datasets/ingested/raw/31c7ad3024ee106a06e564d5b07c157155ac21b684e4e7acef0705eb35526d02.response",
-          "retrieved_at": "2026-12-11T11:32:32.478929+00:00",
-          "snapshot": "research/datasets/ingested/snapshots/219a403b5543cdf92285054fd37fa123e4224797cba0ec861e6f2987dd0c7410.json",
-          "source_session": "2026-12-10",
-          "status": "VALIDATED"
-        },
-        "AMZN": {
-          "http_status": 200,
-          "raw_path": "research/datasets/ingested/raw/40b273c96eff65e784a3dc95121b1722e8b403ad828271e73f19437b3b719ef1.response",
-          "retrieved_at": "2026-12-11T11:32:33.182766+00:00",
-          "snapshot": "research/datasets/ingested/snapshots/83522ee4316be7414db068a82305160e1683e956afe54367a90b8922f21e945b.json",
-          "source_session": "2026-12-10",
-          "status": "VALIDATED"
-        },
-        "MSFT": {
-          "http_status": 200,
-          "raw_path": "research/datasets/ingested/raw/7b1ac692c8415cb4e434e8f5c8be5e86512aa88f53350195f837762403d0f2c2.response",
-          "retrieved_at": "2026-12-11T11:32:32.701464+00:00",
-          "snapshot": "research/datasets/ingested/snapshots/adbe119d8e2f48c992e01776eb29ef0b9812da0a186e588aadd483f6837d8a1a.json",
-          "source_session": "2026-12-10",
-          "status": "VALIDATED"
-        },
-        "NVDA": {
-          "http_status": 200,
-          "raw_path": "research/datasets/ingested/raw/9bddef696ad2f180d4ef65df10d19a60b4b8d5140503e98ebc91dadc61ca50a4.response",
-          "retrieved_at": "2026-12-11T11:32:32.926529+00:00",
-          "snapshot": "research/datasets/ingested/snapshots/78fe2911dedc6e352dadcf06617de7567838bea24e4ca85fb05336d559a33509.json",
-          "source_session": "2026-12-10",
-          "status": "VALIDATED"
-        }
-      }
+      ]
     },
     {
       "id": "crypto",
@@ -96,7 +64,7 @@
       "last_verified_data_session": null,
       "last_successful_account_advancement": null,
       "last_recorded_valuation": "2026-10-24",
-      "checked_at": "2026-12-11T12:11:25.671929+00:00",
+      "checked_at": "2026-12-11T14:54:55.142323+00:00",
       "expires_at": "2026-12-12T00:00:00+00:00",
       "data_fresh": false,
       "workflow": {
@@ -126,7 +94,7 @@
       "explanations": [
         "All four forward accounts use separate downloads without accepted input or publication receipts. Saved valuations remain historical and unverified."
       ],
-      "checked_at": "2026-12-11T12:11:25.671929+00:00",
+      "checked_at": "2026-12-11T14:54:55.142323+00:00",
       "expires_at": "2026-12-11T21:00:00+00:00",
       "expected_session": "2026-12-10",
       "last_verified_data_session": null,

@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-12-11T12:18:23.371391+00:00",
+  "export": "research/datasets/ingested/exports/44dbe8675fe5305178b75dbaf3df045208d8ee6b5bc650640970f14ac45eef78.csv",
+  "market": "stock",
+  "snapshots": {
+    "AAPL": "research/datasets/ingested/snapshots/a2720122b641e5b78f18fe55ea162373f533e938d9b20c8000a8f7597113f7a7.json",
+    "AMZN": "research/datasets/ingested/snapshots/2f388292c387805b1aa343c867a4f7d9cf34ff3d9698af5bacc1095e2df6f393.json",
+    "MSFT": "research/datasets/ingested/snapshots/2fa325f79f3f18caf52e1d8774136f6085fea41a676415203a55a77c42616830.json",
+    "NVDA": "research/datasets/ingested/snapshots/201241bdc22165f066ccd40d6cd12b511f37d8908e6529e9f2a1575d2ca6cb72.json"
+  },
+  "symbols": {
+    "AAPL": {
+      "http_status": 200,
+      "raw_path": "research/datasets/ingested/raw/11b4578336a84f922168e72abaddde4492b21cb3df57c0e50200d290fbff13c6.response",
+      "retrieved_at": "2026-12-11T12:18:23.506282+00:00",
+      "snapshot": "research/datasets/ingested/snapshots/a2720122b641e5b78f18fe55ea162373f533e938d9b20c8000a8f7597113f7a7.json",
+      "source_session": "2026-12-10",
+      "status": "VALIDATED"
+    },
+    "AMZN": {
+      "http_status": 200,
+      "raw_path": "research/datasets/ingested/raw/b92537b5a01b5b540b651e8be212a2d3b36438462b88853df32db734abdb3f4d.response",
+      "retrieved_at": "2026-12-11T12:18:23.930760+00:00",
+      "snapshot": "research/datasets/ingested/snapshots/2f388292c387805b1aa343c867a4f7d9cf34ff3d9698af5bacc1095e2df6f393.json",
+      "source_session": "2026-12-10",
+      "status": "VALIDATED"
+    },
+    "MSFT": {
+      "http_status": 200,
+      "raw_path": "research/datasets/ingested/raw/af30da9469bffd8bd45b179c9723245cd8f1a8fb7c83a834a7989138f1c9c204.response",
+      "retrieved_at": "2026-12-11T12:18:23.639421+00:00",
+      "snapshot": "research/datasets/ingested/snapshots/2fa325f79f3f18caf52e1d8774136f6085fea41a676415203a55a77c42616830.json",
+      "source_session": "2026-12-10",
+      "status": "VALIDATED"
+    },
+    "NVDA": {
+      "http_status": 200,
+      "raw_path": "research/datasets/ingested/raw/166dcd2a9218bdeda4162e2de48cb61cd07a01d6c4069d5c106705f0765d6cd7.response",
+      "retrieved_at": "2026-12-11T12:18:23.822390+00:00",
+      "snapshot": "research/datasets/ingested/snapshots/201241bdc22165f066ccd40d6cd12b511f37d8908e6529e9f2a1575d2ca6cb72.json",
+      "source_session": "2026-12-10",
+      "status": "VALIDATED"
+    }
+  }
+}

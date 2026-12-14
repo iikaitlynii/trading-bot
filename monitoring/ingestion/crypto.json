@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T10:07:32.729699+00:00",
+  "as_of": "2026-12-14T10:53:55.583375+00:00",
   "expected_symbols": [
     "DOGE-USD",
     "SHIB-USD",
@@ -13,33 +13,33 @@
   "symbols": {
     "BONK-USD": {
       "http_status": 200,
-      "raw_path": "research/datasets/ingested/raw/0867252957046258b5c11a8e8bf59a437b0981072b8b6192de108f72972992ab.response",
-      "retrieved_at": "2026-12-13T10:07:33.539530+00:00",
-      "snapshot": "research/datasets/ingested/snapshots/4a41483e07938b1709197b127ad2a93dba2b29e9346a2e60a910adeaecd30e17.json",
-      "source_session": "2026-12-12",
+      "raw_path": "research/datasets/ingested/raw/457551a43f97347594910e713a3c141dec656e86e402e2daf1f819e5046a78f6.response",
+      "retrieved_at": "2026-12-14T10:53:56.708627+00:00",
+      "snapshot": "research/datasets/ingested/snapshots/4dc938cee6e1a2062363e82ee9dfa3feb2606eccd0a07d0bcac559010d5d946d.json",
+      "source_session": "2026-12-13",
       "status": "VALIDATED"
     },
     "DOGE-USD": {
       "http_status": 200,
-      "raw_path": "research/datasets/ingested/raw/e11c14bdf0469995d7ac889213a3de9d138cbb14e10d0719125d85d6fc16610c.response",
-      "retrieved_at": "2026-12-13T10:07:32.933492+00:00",
-      "snapshot": "research/datasets/ingested/snapshots/a7db6e536014beb3f2c08f6c3b767c09ee5775909618b220a4a7d06819403521.json",
-      "source_session": "2026-12-12",
+      "raw_path": "research/datasets/ingested/raw/d431f061b56436a33e39db0c37fee67a8cc5f349537335ff6b5396de28353fc1.response",
+      "retrieved_at": "2026-12-14T10:53:55.908611+00:00",
+      "snapshot": "research/datasets/ingested/snapshots/6f39b7df72d076bfaf8334a3dd271848137e54377f46b472350e9bd46eceda02.json",
+      "source_session": "2026-12-13",
       "status": "VALIDATED"
     },
     "PEPE-USD": {
       "http_status": 404,
       "raw_path": "research/datasets/ingested/raw/f0b5f9feeac9f1fc93c31b1edc03fbc1fda4acb3ec5e233ebb39d6f8b66e1769.response",
       "reason": "PROVIDER_HTTP_404: support/history undetermined",
-      "retrieved_at": "2026-12-13T10:07:33.287944+00:00",
+      "retrieved_at": "2026-12-14T10:53:56.464210+00:00",
       "status": "BLOCKED"
     },
     "SHIB-USD": {
       "http_status": 200,
-      "raw_path": "research/datasets/ingested/raw/13cb4c63799780d6f6cdf59f33344543e059bfcf3607daa2989c1706c6cbb623.response",
-      "retrieved_at": "2026-12-13T10:07:33.126473+00:00",
-      "snapshot": "research/datasets/ingested/snapshots/8bd8c51d7bfb2dcb80bcb47ffc6ba3eba80da326b948e43d39d112a941d02055.json",
-      "source_session": "2026-12-12",
+      "raw_path": "research/datasets/ingested/raw/15f44b949dfbc9b21480bc95af422562e29614a9446a55642c0b0d5df3d8a644.response",
+      "retrieved_at": "2026-12-14T10:53:56.276563+00:00",
+      "snapshot": "research/datasets/ingested/snapshots/94892e3386936be5a780ec67eff630ee2e96f60d3c48ec143c84069b9af38b56.json",
+      "source_session": "2026-12-13",
       "status": "VALIDATED"
     }
   }

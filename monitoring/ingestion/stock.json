@@ -1,6 +1,5 @@
 {
-  "as_of": "2026-12-15T16:00:08.825485+00:00",
-  "bundle": "research/datasets/ingested/bundles/6b971d655bf1c954c74fd5a05f138d411e38a09440372998004967c4b8e815b1.json",
+  "as_of": "2026-12-16T09:49:16.049543+00:00",
   "expected_symbols": [
     "AAPL",
     "MSFT",
@@ -8,40 +7,37 @@
     "AMZN"
   ],
   "market": "stock",
-  "publication": "LOCAL_ACCEPTED",
-  "status": "ACCEPTED",
+  "publication": "NOT_ATTEMPTED",
+  "reason": "MISSING_SYMBOLS: AAPL, AMZN, MSFT, NVDA",
+  "status": "BLOCKED",
   "symbols": {
     "AAPL": {
       "http_status": 200,
-      "raw_path": "research/datasets/ingested/raw/4659bfdd73eaa989c83eb30fb846f769edfcfcd958146b439856cd9c61af1629.response",
-      "retrieved_at": "2026-12-15T16:00:08.947313+00:00",
-      "snapshot": "research/datasets/ingested/snapshots/5c16bf33523cf230b9ca724afa119d53a72ef40dcdd51d6178600417b10d230f.json",
-      "source_session": "2026-12-14",
-      "status": "VALIDATED"
+      "raw_path": "research/datasets/ingested/raw/a188b8a2622d40fbbe40f4466673ec0a2543fba8fcaef7e86a66142e51d09850.response",
+      "reason": "INVALID_OHLCV: null or nonfinite value",
+      "retrieved_at": "2026-12-16T09:49:16.222115+00:00",
+      "status": "BLOCKED"
     },
     "AMZN": {
       "http_status": 200,
-      "raw_path": "research/datasets/ingested/raw/56f2def6a74dfd9d9e2abffce93ba80a32f6be42af0ea4e7e41454efb06156b3.response",
-      "retrieved_at": "2026-12-15T16:00:09.246144+00:00",
-      "snapshot": "research/datasets/ingested/snapshots/05de07ec2e5a9b1e7ffe4c514668b0b2705a74f0e9b7e36eac259faa70b190dc.json",
-      "source_session": "2026-12-14",
-      "status": "VALIDATED"
+      "raw_path": "research/datasets/ingested/raw/248fbbf5b3435ee989056ff21c93db3925ea204c1b02d47b6587ae66596d9d99.response",
+      "reason": "INVALID_OHLCV: null or nonfinite value",
+      "retrieved_at": "2026-12-16T09:49:16.551334+00:00",
+      "status": "BLOCKED"
     },
     "MSFT": {
       "http_status": 200,
-      "raw_path": "research/datasets/ingested/raw/ce3e97d1b5e7bfebfe8f4245277e5ecedae6f0e76d1f0b1732947461a71b7456.response",
-      "retrieved_at": "2026-12-15T16:00:09.054431+00:00",
-      "snapshot": "research/datasets/ingested/snapshots/8feeb14ed7b3bc42edf8310d59040dfdbd9f46857a643dab4fe49868e634d58c.json",
-      "source_session": "2026-12-14",
-      "status": "VALIDATED"
+      "raw_path": "research/datasets/ingested/raw/9a08a0b76ef8c07170775835cc8e59fcece857c6597764c0f947ac8cad5c7b2c.response",
+      "reason": "INVALID_OHLCV: null or nonfinite value",
+      "retrieved_at": "2026-12-16T09:49:16.340474+00:00",
+      "status": "BLOCKED"
     },
     "NVDA": {
       "http_status": 200,
-      "raw_path": "research/datasets/ingested/raw/ac0d47cfb1b5ef8c618b65e634bafa4dded3c03bda9dcbeed6f36137da7bd7b8.response",
-      "retrieved_at": "2026-12-15T16:00:09.149799+00:00",
-      "snapshot": "research/datasets/ingested/snapshots/96111cd67770f6b447cf3ac265808e896fbd0840c037a5f5dea6ec38454d37fc.json",
-      "source_session": "2026-12-14",
-      "status": "VALIDATED"
+      "raw_path": "research/datasets/ingested/raw/2786dded85047f68e401f37c47b772e0635e0b8f4ef67bac9a392e51ab5552eb.response",
+      "reason": "INVALID_OHLCV: null or nonfinite value",
+      "retrieved_at": "2026-12-16T09:49:16.454196+00:00",
+      "status": "BLOCKED"
     }
   }
 }

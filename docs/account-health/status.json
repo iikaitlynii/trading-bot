@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "simulation_only": true,
-  "checked_at": "2026-12-18T01:28:49.303037+00:00",
+  "checked_at": "2026-12-18T02:33:51.345763+00:00",
   "calendar_version": "xnys-2024-2027-v1",
   "accounts": [
     {
@@ -26,7 +26,7 @@
       "last_verified_data_session": null,
       "last_successful_account_advancement": null,
       "last_recorded_valuation": "2026-11-02",
-      "checked_at": "2026-12-18T01:28:49.303037+00:00",
+      "checked_at": "2026-12-18T02:33:51.345763+00:00",
       "expires_at": "2026-12-18T21:00:00+00:00",
       "data_fresh": false,
       "workflow": {
@@ -66,17 +66,17 @@
       "last_verified_data_session": null,
       "last_successful_account_advancement": null,
       "last_recorded_valuation": "2026-10-24",
-      "checked_at": "2026-12-18T01:28:49.303037+00:00",
+      "checked_at": "2026-12-18T02:33:51.345763+00:00",
       "expires_at": "2026-12-19T00:00:00+00:00",
       "data_fresh": false,
       "workflow": {
         "workflow_id": 339790130,
         "path": ".github/workflows/crypto-paper-trading.yml",
         "status": "FAILURE",
-        "run_id": 49967146470,
+        "run_id": 50210246178,
         "run_attempt": 1,
-        "url": "https://github.com/iikaitlynii/trading-bot/actions/runs/49967146470",
-        "updated_at": "2026-12-17T03:23:26Z",
+        "url": "https://github.com/iikaitlynii/trading-bot/actions/runs/50210246178",
+        "updated_at": "2026-12-18T02:33:27Z",
         "last_successful_run_at": "2026-11-04T03:04:42Z",
         "last_successful_run_id": 41764758528
       },
@@ -96,7 +96,7 @@
       "explanations": [
         "All four forward accounts use separate downloads without accepted input or publication receipts. Saved valuations remain historical and unverified."
       ],
-      "checked_at": "2026-12-18T01:28:49.303037+00:00",
+      "checked_at": "2026-12-18T02:33:51.345763+00:00",
       "expires_at": "2026-12-18T21:00:00+00:00",
       "expected_session": "2026-12-17",
       "last_verified_data_session": null,

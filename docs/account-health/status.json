@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "simulation_only": true,
-  "checked_at": "2026-12-19T01:12:05.839465+00:00",
+  "checked_at": "2026-12-19T01:15:02.192880+00:00",
   "calendar_version": "xnys-2024-2027-v1",
   "accounts": [
     {
@@ -26,17 +26,17 @@
       "last_verified_data_session": null,
       "last_successful_account_advancement": null,
       "last_recorded_valuation": "2026-11-02",
-      "checked_at": "2026-12-19T01:12:05.839465+00:00",
-      "expires_at": "2026-12-20T03:12:05.839465+00:00",
+      "checked_at": "2026-12-19T01:15:02.192880+00:00",
+      "expires_at": "2026-12-20T03:15:02.192880+00:00",
       "data_fresh": false,
       "workflow": {
         "workflow_id": 335407512,
         "path": ".github/workflows/paper-trading.yml",
         "status": "FAILURE",
-        "run_id": 50201330512,
+        "run_id": 50423797260,
         "run_attempt": 1,
-        "url": "https://github.com/iikaitlynii/trading-bot/actions/runs/50201330512",
-        "updated_at": "2026-12-18T01:28:24Z",
+        "url": "https://github.com/iikaitlynii/trading-bot/actions/runs/50423797260",
+        "updated_at": "2026-12-19T01:14:31Z",
         "last_successful_run_at": "2026-11-04T02:17:28Z",
         "last_successful_run_id": 41759638239
       },
@@ -66,7 +66,7 @@
       "last_verified_data_session": null,
       "last_successful_account_advancement": null,
       "last_recorded_valuation": "2026-10-24",
-      "checked_at": "2026-12-19T01:12:05.839465+00:00",
+      "checked_at": "2026-12-19T01:15:02.192880+00:00",
       "expires_at": "2026-12-20T00:00:00+00:00",
       "data_fresh": false,
       "workflow": {
@@ -96,8 +96,8 @@
       "explanations": [
         "All four forward accounts use separate downloads without accepted input or publication receipts. Saved valuations remain historical and unverified."
       ],
-      "checked_at": "2026-12-19T01:12:05.839465+00:00",
-      "expires_at": "2026-12-20T03:12:05.839465+00:00",
+      "checked_at": "2026-12-19T01:15:02.192880+00:00",
+      "expires_at": "2026-12-20T03:15:02.192880+00:00",
       "expected_session": "2026-12-18",
       "last_verified_data_session": null,
       "last_successful_account_advancement": null,
@@ -145,10 +145,10 @@
         "workflow_id": 335407512,
         "path": ".github/workflows/paper-trading.yml",
         "status": "FAILURE",
-        "run_id": 50201330512,
+        "run_id": 50423797260,
         "run_attempt": 1,
-        "url": "https://github.com/iikaitlynii/trading-bot/actions/runs/50201330512",
-        "updated_at": "2026-12-18T01:28:24Z",
+        "url": "https://github.com/iikaitlynii/trading-bot/actions/runs/50423797260",
+        "updated_at": "2026-12-19T01:14:31Z",
         "last_successful_run_at": "2026-11-04T02:17:28Z",
         "last_successful_run_id": 41759638239
       },

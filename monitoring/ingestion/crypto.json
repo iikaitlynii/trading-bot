@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19T02:25:26.320931+00:00",
+  "as_of": "2026-12-20T02:04:41.549293+00:00",
   "expected_symbols": [
     "DOGE-USD",
     "SHIB-USD",
@@ -13,30 +13,30 @@
   "symbols": {
     "BONK-USD": {
       "http_status": 200,
-      "raw_path": "research/datasets/ingested/raw/1002923b55f8ba8e05918d96657348b936044a443c258688f63ca06213cef679.response",
+      "raw_path": "research/datasets/ingested/raw/46b76fd43bf2acaa6527c549102bf080aff15552dc740c71f9daac1ccbf9cc84.response",
       "reason": "INVALID_OHLCV: null or nonfinite value",
-      "retrieved_at": "2026-12-19T02:25:26.777187+00:00",
+      "retrieved_at": "2026-12-20T02:04:41.869166+00:00",
       "status": "BLOCKED"
     },
     "DOGE-USD": {
       "http_status": 200,
-      "raw_path": "research/datasets/ingested/raw/3b4718aea40a94b81d611c6555af0e7db6173f4f320406a4707c9fb4878d5fdd.response",
+      "raw_path": "research/datasets/ingested/raw/95f0f674ded897ea065204fd7413f2eda0551ddec22deac9bfa90380881dd756.response",
       "reason": "INVALID_OHLCV: null or nonfinite value",
-      "retrieved_at": "2026-12-19T02:25:26.539558+00:00",
+      "retrieved_at": "2026-12-20T02:04:41.640585+00:00",
       "status": "BLOCKED"
     },
     "PEPE-USD": {
       "http_status": 404,
       "raw_path": "research/datasets/ingested/raw/f0b5f9feeac9f1fc93c31b1edc03fbc1fda4acb3ec5e233ebb39d6f8b66e1769.response",
       "reason": "PROVIDER_HTTP_404: support/history undetermined",
-      "retrieved_at": "2026-12-19T02:25:26.691875+00:00",
+      "retrieved_at": "2026-12-20T02:04:41.789093+00:00",
       "status": "BLOCKED"
     },
     "SHIB-USD": {
       "http_status": 200,
-      "raw_path": "research/datasets/ingested/raw/af2c7efad7d9e2b968d66f7707fa869fa8a24e83106e19b358d26fc7e5db834d.response",
+      "raw_path": "research/datasets/ingested/raw/5e0b4d6a623637199b0f1b0aab49e9a615f85ef19ce49294e67a610ec2f69e12.response",
       "reason": "INVALID_OHLCV: null or nonfinite value",
-      "retrieved_at": "2026-12-19T02:25:26.629253+00:00",
+      "retrieved_at": "2026-12-20T02:04:41.732494+00:00",
       "status": "BLOCKED"
     }
   }

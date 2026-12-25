@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24T02:33:02.241436+00:00",
+  "as_of": "2026-12-25T02:29:58.495048+00:00",
   "expected_symbols": [
     "AAPL",
     "MSFT",
@@ -13,30 +13,30 @@
   "symbols": {
     "AAPL": {
       "http_status": 200,
-      "raw_path": "research/datasets/ingested/raw/5eb9b0793e082316993b9b7156735048ef5860c63f4f46dd37dd521398a1515b.response",
+      "raw_path": "research/datasets/ingested/raw/b5d127a01368844f2e3d585bcc441e18e1fa0067cdd30d496311a5570a649de5.response",
       "reason": "INVALID_OHLCV: null or nonfinite value",
-      "retrieved_at": "2026-12-24T02:33:02.498953+00:00",
+      "retrieved_at": "2026-12-25T02:29:58.722285+00:00",
       "status": "BLOCKED"
     },
     "AMZN": {
       "http_status": 200,
-      "raw_path": "research/datasets/ingested/raw/6913ef99d04d441696c4cf35edc5009ab3d6d5545612429676041521375e4fbd.response",
+      "raw_path": "research/datasets/ingested/raw/d5fc5503192df25bc0987150c00fb6e4260760036ac93e31d4405d9224a4d2a4.response",
       "reason": "INVALID_OHLCV: null or nonfinite value",
-      "retrieved_at": "2026-12-24T02:33:03.018552+00:00",
+      "retrieved_at": "2026-12-25T02:29:59.173082+00:00",
       "status": "BLOCKED"
     },
     "MSFT": {
       "http_status": 200,
-      "raw_path": "research/datasets/ingested/raw/349dbf45acba727ea90ac47079a6dab9c00c51f1b9b06595c3d0a3bc7aaad6ad.response",
+      "raw_path": "research/datasets/ingested/raw/eba4016ba7ce2a1c182cbdd294873662d54908b838b31558da6f7a3322faddd6.response",
       "reason": "INVALID_OHLCV: null or nonfinite value",
-      "retrieved_at": "2026-12-24T02:33:02.673812+00:00",
+      "retrieved_at": "2026-12-25T02:29:58.832038+00:00",
       "status": "BLOCKED"
     },
     "NVDA": {
       "http_status": 200,
-      "raw_path": "research/datasets/ingested/raw/8da2d5da3615415871d08e8d5d98854d321b50f6767de12074e760e7a2a780b9.response",
+      "raw_path": "research/datasets/ingested/raw/24d930e5afc1c9ceab688f89c148cc985d64dced423eee85d2a98e7b20def7fc.response",
       "reason": "INVALID_OHLCV: null or nonfinite value",
-      "retrieved_at": "2026-12-24T02:33:02.836603+00:00",
+      "retrieved_at": "2026-12-25T02:29:59.007502+00:00",
       "status": "BLOCKED"
     }
   }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "simulation_only": true,
-  "checked_at": "2026-12-24T23:25:59.615594+00:00",
+  "checked_at": "2026-12-25T02:30:48.291519+00:00",
   "calendar_version": "xnys-2024-2027-v1",
   "accounts": [
     {
@@ -26,17 +26,17 @@
       "last_verified_data_session": null,
       "last_successful_account_advancement": null,
       "last_recorded_valuation": "2026-11-02",
-      "checked_at": "2026-12-24T23:25:59.615594+00:00",
-      "expires_at": "2026-12-26T01:25:59.615594+00:00",
+      "checked_at": "2026-12-25T02:30:48.291519+00:00",
+      "expires_at": "2026-12-26T04:30:48.291519+00:00",
       "data_fresh": false,
       "workflow": {
         "workflow_id": 335407512,
         "path": ".github/workflows/paper-trading.yml",
         "status": "FAILURE",
-        "run_id": 51492378816,
+        "run_id": 51709676856,
         "run_attempt": 1,
-        "url": "https://github.com/iikaitlynii/trading-bot/actions/runs/51492378816",
-        "updated_at": "2026-12-24T02:33:11Z",
+        "url": "https://github.com/iikaitlynii/trading-bot/actions/runs/51709676856",
+        "updated_at": "2026-12-25T02:30:06Z",
         "last_successful_run_at": "2026-11-04T02:17:28Z",
         "last_successful_run_id": 41759638239
       },
@@ -62,12 +62,12 @@
         "[Errno 2] No such file or directory: 'monitoring/account_receipts/crypto.json'",
         "MISSING_SYMBOLS: BONK-USD, DOGE-USD, PEPE-USD, SHIB-USD"
       ],
-      "expected_session": "2026-12-23",
+      "expected_session": "2026-12-24",
       "last_verified_data_session": null,
       "last_successful_account_advancement": null,
       "last_recorded_valuation": "2026-10-24",
-      "checked_at": "2026-12-24T23:25:59.615594+00:00",
-      "expires_at": "2026-12-25T00:00:00+00:00",
+      "checked_at": "2026-12-25T02:30:48.291519+00:00",
+      "expires_at": "2026-12-26T00:00:00+00:00",
       "data_fresh": false,
       "workflow": {
         "workflow_id": 339790130,
@@ -96,8 +96,8 @@
       "explanations": [
         "All four forward accounts use separate downloads without accepted input or publication receipts. Saved valuations remain historical and unverified."
       ],
-      "checked_at": "2026-12-24T23:25:59.615594+00:00",
-      "expires_at": "2026-12-26T01:25:59.615594+00:00",
+      "checked_at": "2026-12-25T02:30:48.291519+00:00",
+      "expires_at": "2026-12-26T04:30:48.291519+00:00",
       "expected_session": "2026-12-24",
       "last_verified_data_session": null,
       "last_successful_account_advancement": null,
@@ -145,10 +145,10 @@
         "workflow_id": 335407512,
         "path": ".github/workflows/paper-trading.yml",
         "status": "FAILURE",
-        "run_id": 51492378816,
+        "run_id": 51709676856,
         "run_attempt": 1,
-        "url": "https://github.com/iikaitlynii/trading-bot/actions/runs/51492378816",
-        "updated_at": "2026-12-24T02:33:11Z",
+        "url": "https://github.com/iikaitlynii/trading-bot/actions/runs/51709676856",
+        "updated_at": "2026-12-25T02:30:06Z",
         "last_successful_run_at": "2026-11-04T02:17:28Z",
         "last_successful_run_id": 41759638239
       },

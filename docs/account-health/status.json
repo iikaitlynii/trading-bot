@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "simulation_only": true,
-  "checked_at": "2026-12-26T12:51:27.619859+00:00",
+  "checked_at": "2026-12-26T18:00:16.709778+00:00",
   "calendar_version": "xnys-2024-2027-v1",
   "accounts": [
     {
@@ -24,8 +24,8 @@
       "last_verified_data_session": null,
       "last_successful_account_advancement": null,
       "last_recorded_valuation": "2026-11-02",
-      "checked_at": "2026-12-26T12:51:27.619859+00:00",
-      "expires_at": "2026-12-27T14:51:27.619859+00:00",
+      "checked_at": "2026-12-26T18:00:16.709778+00:00",
+      "expires_at": "2026-12-27T20:00:16.709778+00:00",
       "data_fresh": false,
       "workflow": {
         "workflow_id": 335407512,
@@ -64,7 +64,7 @@
       "last_verified_data_session": null,
       "last_successful_account_advancement": null,
       "last_recorded_valuation": "2026-10-24",
-      "checked_at": "2026-12-26T12:51:27.619859+00:00",
+      "checked_at": "2026-12-26T18:00:16.709778+00:00",
       "expires_at": "2026-12-27T00:00:00+00:00",
       "data_fresh": false,
       "workflow": {
@@ -94,8 +94,8 @@
       "explanations": [
         "All four forward accounts use separate downloads without accepted input or publication receipts. Saved valuations remain historical and unverified."
       ],
-      "checked_at": "2026-12-26T12:51:27.619859+00:00",
-      "expires_at": "2026-12-27T14:51:27.619859+00:00",
+      "checked_at": "2026-12-26T18:00:16.709778+00:00",
+      "expires_at": "2026-12-27T20:00:16.709778+00:00",
       "expected_session": "2026-12-24",
       "last_verified_data_session": null,
       "last_successful_account_advancement": null,

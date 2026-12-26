@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "simulation_only": true,
-  "checked_at": "2026-12-25T23:53:41.076739+00:00",
+  "checked_at": "2026-12-26T02:17:44.880205+00:00",
   "calendar_version": "xnys-2024-2027-v1",
   "accounts": [
     {
@@ -9,34 +9,30 @@
       "label": "STOCK",
       "status": "BLOCKED",
       "reason_codes": [
-        "DATA_MISSING_INVALID_OR_STALE",
         "ACCOUNT_INVALID_OR_STALE",
         "HISTORICAL_RECONCILIATION_REQUIRED",
-        "PUBLICATION_UNCONFIRMED",
-        "INGESTION_UNKNOWN_OR_BLOCKED"
+        "PUBLICATION_UNCONFIRMED"
       ],
       "explanations": [
-        "raw bytes do not reproduce accepted snapshot",
         "duplicate performance sessions; historical reconciliation required",
         "Original timestamped provider responses absent; arithmetic consistency does not authenticate market sessions.",
-        "[Errno 2] No such file or directory: 'monitoring/account_receipts/stock.json'",
-        "MISSING_SYMBOLS: AAPL, AMZN, MSFT, NVDA"
+        "[Errno 2] No such file or directory: 'monitoring/account_receipts/stock.json'"
       ],
       "expected_session": "2026-12-24",
-      "last_verified_data_session": null,
+      "last_verified_data_session": "2026-12-24",
       "last_successful_account_advancement": null,
       "last_recorded_valuation": "2026-11-02",
-      "checked_at": "2026-12-25T23:53:41.076739+00:00",
-      "expires_at": "2026-12-27T01:53:41.076739+00:00",
-      "data_fresh": false,
+      "checked_at": "2026-12-26T02:17:44.880205+00:00",
+      "expires_at": "2026-12-27T04:17:44.880205+00:00",
+      "data_fresh": true,
       "workflow": {
         "workflow_id": 335407512,
         "path": ".github/workflows/paper-trading.yml",
         "status": "FAILURE",
-        "run_id": 51709676856,
+        "run_id": 51882755124,
         "run_attempt": 1,
-        "url": "https://github.com/iikaitlynii/trading-bot/actions/runs/51709676856",
-        "updated_at": "2026-12-25T02:30:06Z",
+        "url": "https://github.com/iikaitlynii/trading-bot/actions/runs/51882755124",
+        "updated_at": "2026-12-26T02:17:15Z",
         "last_successful_run_at": "2026-11-04T02:17:28Z",
         "last_successful_run_id": 41759638239
       },
@@ -44,7 +40,41 @@
         "https://github.com/iikaitlynii/trading-bot/blob/main/research/reliability/README.md",
         "https://github.com/iikaitlynii/trading-bot/blob/main/paper/performance.csv",
         "https://github.com/iikaitlynii/trading-bot/blob/main/research/reliability/recovery-v1/README.md"
-      ]
+      ],
+      "symbols": {
+        "AAPL": {
+          "http_status": 200,
+          "raw_path": "research/datasets/ingested/raw/720e2d3107cffc40439478d3b2b6c702a7b0c614209adaaf02568beeb040c83b.response",
+          "retrieved_at": "2026-12-26T02:17:06.544279+00:00",
+          "snapshot": "research/datasets/ingested/snapshots/1e2ec701f324efb066125b28c6a8761e4b627a0611513d8fff8d534c11ec5a38.json",
+          "source_session": "2026-12-24",
+          "status": "VALIDATED"
+        },
+        "AMZN": {
+          "http_status": 200,
+          "raw_path": "research/datasets/ingested/raw/c5b1f891f4282dbcb5754d5bddd727ae7ca5ac638423d5d9c52326b2236400bb.response",
+          "retrieved_at": "2026-12-26T02:17:06.880761+00:00",
+          "snapshot": "research/datasets/ingested/snapshots/2cd9e378c945289423ac0e5d14415924b8e70f70db4457afada4276995aa7e99.json",
+          "source_session": "2026-12-24",
+          "status": "VALIDATED"
+        },
+        "MSFT": {
+          "http_status": 200,
+          "raw_path": "research/datasets/ingested/raw/12c947e9191c4c6c8c36c413749c47af5913f17a2cfdb529f66b60a71076413d.response",
+          "retrieved_at": "2026-12-26T02:17:06.675131+00:00",
+          "snapshot": "research/datasets/ingested/snapshots/307a4bc19e45c7fb2b04ebb543d1566343781910f09189b9b0a6bc66f12d425c.json",
+          "source_session": "2026-12-24",
+          "status": "VALIDATED"
+        },
+        "NVDA": {
+          "http_status": 200,
+          "raw_path": "research/datasets/ingested/raw/5c06750615d35cf55ca65183e7d107946203a8208621a03b7a7c6a3ea39232b5.response",
+          "retrieved_at": "2026-12-26T02:17:06.789122+00:00",
+          "snapshot": "research/datasets/ingested/snapshots/3891c58b324dde105e6412a36938631ba0068dad4d19bf79ce98a2f9725ba598.json",
+          "source_session": "2026-12-24",
+          "status": "VALIDATED"
+        }
+      }
     },
     {
       "id": "crypto",
@@ -62,12 +92,12 @@
         "[Errno 2] No such file or directory: 'monitoring/account_receipts/crypto.json'",
         "MISSING_SYMBOLS: BONK-USD, DOGE-USD, PEPE-USD, SHIB-USD"
       ],
-      "expected_session": "2026-12-24",
+      "expected_session": "2026-12-25",
       "last_verified_data_session": null,
       "last_successful_account_advancement": null,
       "last_recorded_valuation": "2026-10-24",
-      "checked_at": "2026-12-25T23:53:41.076739+00:00",
-      "expires_at": "2026-12-26T00:00:00+00:00",
+      "checked_at": "2026-12-26T02:17:44.880205+00:00",
+      "expires_at": "2026-12-27T00:00:00+00:00",
       "data_fresh": false,
       "workflow": {
         "workflow_id": 339790130,
@@ -96,8 +126,8 @@
       "explanations": [
         "All four forward accounts use separate downloads without accepted input or publication receipts. Saved valuations remain historical and unverified."
       ],
-      "checked_at": "2026-12-25T23:53:41.076739+00:00",
-      "expires_at": "2026-12-27T01:53:41.076739+00:00",
+      "checked_at": "2026-12-26T02:17:44.880205+00:00",
+      "expires_at": "2026-12-27T04:17:44.880205+00:00",
       "expected_session": "2026-12-24",
       "last_verified_data_session": null,
       "last_successful_account_advancement": null,
@@ -145,10 +175,10 @@
         "workflow_id": 335407512,
         "path": ".github/workflows/paper-trading.yml",
         "status": "FAILURE",
-        "run_id": 51709676856,
+        "run_id": 51882755124,
         "run_attempt": 1,
-        "url": "https://github.com/iikaitlynii/trading-bot/actions/runs/51709676856",
-        "updated_at": "2026-12-25T02:30:06Z",
+        "url": "https://github.com/iikaitlynii/trading-bot/actions/runs/51882755124",
+        "updated_at": "2026-12-26T02:17:15Z",
         "last_successful_run_at": "2026-11-04T02:17:28Z",
         "last_successful_run_id": 41759638239
       },

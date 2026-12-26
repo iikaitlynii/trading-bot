@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "simulation_only": true,
-  "checked_at": "2026-12-26T02:17:44.880205+00:00",
+  "checked_at": "2026-12-26T03:13:44.453775+00:00",
   "calendar_version": "xnys-2024-2027-v1",
   "accounts": [
     {
@@ -22,8 +22,8 @@
       "last_verified_data_session": "2026-12-24",
       "last_successful_account_advancement": null,
       "last_recorded_valuation": "2026-11-02",
-      "checked_at": "2026-12-26T02:17:44.880205+00:00",
-      "expires_at": "2026-12-27T04:17:44.880205+00:00",
+      "checked_at": "2026-12-26T03:13:44.453775+00:00",
+      "expires_at": "2026-12-27T05:13:44.453775+00:00",
       "data_fresh": true,
       "workflow": {
         "workflow_id": 335407512,
@@ -96,17 +96,17 @@
       "last_verified_data_session": null,
       "last_successful_account_advancement": null,
       "last_recorded_valuation": "2026-10-24",
-      "checked_at": "2026-12-26T02:17:44.880205+00:00",
+      "checked_at": "2026-12-26T03:13:44.453775+00:00",
       "expires_at": "2026-12-27T00:00:00+00:00",
       "data_fresh": false,
       "workflow": {
         "workflow_id": 339790130,
         "path": ".github/workflows/crypto-paper-trading.yml",
         "status": "FAILURE",
-        "run_id": 51715535737,
+        "run_id": 51888752161,
         "run_attempt": 1,
-        "url": "https://github.com/iikaitlynii/trading-bot/actions/runs/51715535737",
-        "updated_at": "2026-12-25T03:16:14Z",
+        "url": "https://github.com/iikaitlynii/trading-bot/actions/runs/51888752161",
+        "updated_at": "2026-12-26T03:13:15Z",
         "last_successful_run_at": "2026-11-04T03:04:42Z",
         "last_successful_run_id": 41764758528
       },
@@ -126,8 +126,8 @@
       "explanations": [
         "All four forward accounts use separate downloads without accepted input or publication receipts. Saved valuations remain historical and unverified."
       ],
-      "checked_at": "2026-12-26T02:17:44.880205+00:00",
-      "expires_at": "2026-12-27T04:17:44.880205+00:00",
+      "checked_at": "2026-12-26T03:13:44.453775+00:00",
+      "expires_at": "2026-12-27T05:13:44.453775+00:00",
       "expected_session": "2026-12-24",
       "last_verified_data_session": null,
       "last_successful_account_advancement": null,
